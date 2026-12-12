@@ -285,6 +285,14 @@ All resources are freely available except those with a 💲 icon.
   - Language: English
   - Author: Westbay Engineers
 
+- **[Machsizer bottleneck analysis](https://machsizer.com/bottleneck-analysis)**
+
+  Web-based simulation of a production line as stations in series with blocking: machines in parallel per station, finite buffers between stations, breakdowns and variable process times. Shows output and the bottleneck on paper and as simulated, and where each station's time went (working, blocked, starved, under repair). Runs in the browser, no account.
+  - License: Freeware
+  - Listed since: December 2026
+  - Language: English
+  - Author: Johannes Levin, Machsizer
+
 - **[G/G/c/K+G Simulator](https://a-herzog.github.io/MiniSimulator/)**
 
   The G/G/c/K+G simulator is a web service for simulating queueing models with general inter-arrival and service times, with options for batch arrival, batch service, impatience, retry and forwarding.
